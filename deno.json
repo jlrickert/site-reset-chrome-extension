@@ -6,6 +6,9 @@
     "license": "apache 2.0",
     "compilerOptions": {
         "lib": ["dom", "dom.iterable", "webworker", "es2022"],
-        "types": ["chrome"]
+        "types": ["npm:@types/chrome"]
+    },
+    "imports": {
+        "@types/chrome": "npm:@types/chrome@^0.1.18"
     }
 }

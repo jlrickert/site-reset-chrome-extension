@@ -1,0 +1,11 @@
+{
+    "$schema": "https://raw.githubusercontent.com/denoland/deno/main/cli/schemas/config-file.v1.json",
+    "fmt": {
+        "options": { "indentWidth": 4 }
+    },
+    "license": "apache 2.0",
+    "compilerOptions": {
+        "lib": ["dom", "dom.iterable", "webworker", "es2022"],
+        "types": ["chrome"]
+    }
+}

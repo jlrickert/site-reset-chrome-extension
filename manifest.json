@@ -1,0 +1,26 @@
+{
+    "$schema": "https://www.schemastore.org/chrome-manifest.json",
+    "manifest_version": 3,
+    "name": "Clear Site Data Hotkey",
+    "version": "0.1.0",
+    "permissions": [
+        "cookies",
+        "browsingData",
+        "tabs",
+        "notifications"
+    ],
+	"icons": {
+		"128": "icon.png"
+	},
+    "background": {
+        "service_worker": "background.js"
+    },
+    "commands": {
+        "clear-site-data": {
+            "suggested_key": {
+                "default": "Ctrl+Shift+K"
+            },
+            "description": "Clear cookies, cache, and storage for current site"
+        }
+    }
+}
